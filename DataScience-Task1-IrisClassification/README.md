@@ -36,4 +36,4 @@ jupyter notebook iris_classification.ipynb
 ```
 
 ## Demo
-LinkedIn demo video: TBD
+LinkedIn demo video: https://lnkd.in/p/dzyHnnfK
