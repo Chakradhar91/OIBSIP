@@ -1,4 +1,4 @@
-# Task 3 - Email Spam Detection with Machine Learning
+# Task 4 - Email Spam Detection with Machine Learning
 
 ## Objective
 Build an NLP classifier that separates spam messages from legitimate (ham) messages.

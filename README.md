@@ -11,8 +11,8 @@ This repository holds all my task submissions for the AICTE Oasis Infobyte Inter
 | # | Task | Folder | Status |
 |---|------|--------|--------|
 | 1 | Iris Flower Classification | [DataScience-Task1-IrisClassification](./DataScience-Task1-IrisClassification) | Done |
-| 2 | Car Price Prediction with Machine Learning | [DataScience-Task2-CarPricePrediction](./DataScience-Task2-CarPricePrediction) | Planned |
-| 3 | Email Spam Detection with Machine Learning | [DataScience-Task3-EmailSpamDetection](./DataScience-Task3-EmailSpamDetection) | Planned |
+| 3 | Car Price Prediction with Machine Learning | [DataScience-Task3-CarPricePrediction](./DataScience-Task2-CarPricePrediction) | Planned |
+| 4 | Email Spam Detection with Machine Learning | [DataScience-Task4-EmailSpamDetection](./DataScience-Task3-EmailSpamDetection) | Planned |
 
 ## Tech Stack
 
