@@ -40,7 +40,7 @@ CarDekho used-car data from Kaggle ("Vehicle dataset from CarDekho"): 4,340 list
 No engine size, power or variant details, and few luxury cars, so very expensive cars are predicted less accurately.
 
 ## Demo
-LinkedIn demo video: (to be added)
+LinkedIn demo video: https://lnkd.in/p/dv42TjW2
 
 ## How to Run
 ```bash
