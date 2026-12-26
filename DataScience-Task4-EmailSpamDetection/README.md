@@ -38,7 +38,7 @@ SMS Spam Collection (UCI Machine Learning Repository, via Kaggle: uciml/sms-spam
 Only 5,169 unique SMS messages, so results may not carry over to other kinds of email.
 
 ## Demo
-LinkedIn demo video: (to be added)
+LinkedIn demo video: https://lnkd.in/p/dv42TjW2
 
 ## How to Run
 ```bash
